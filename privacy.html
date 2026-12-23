@@ -9,7 +9,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Quatle, the online multiplayer quiz game. Version 0.2 (draft), 26 November 2026.</p>
+  <p class="updated">Quatle, the online multiplayer quiz game. Version 0.3 (draft), 23 December 2026.</p>
 
   <div class="card">
     <h2>1. Who is responsible</h2>
@@ -22,7 +22,10 @@
     <ul>
       <li><strong>Account:</strong> e-mail address, password (stored only in protected, hashed form), username, date of birth. We need them to create and protect your account, and the date of birth to check that you are at least 16 and whether chat is allowed for you (18+).</li>
       <li><strong>Profile and game:</strong> avatar, level, XP, wins, losses, draws, your battles, the answers you give and how long they take, the categories you choose. Needed to run the game and show your profile and results.</li>
-      <li><strong>Social:</strong> friends, friend requests, blocked players, chat messages (only between adults), and when you were last active in the app. Needed for the friends and chat features and to run the game.</li>
+      <li><strong>Social:</strong> friends, friend requests, blocked players, chat messages (only between adults). Needed for the friends and chat features.</li>
+      <li><strong>Last activity:</strong> the time you last used the app. We use it to pick opponents for random battles only among players who were active in the last 30 days. Other players cannot see it.</li>
+      <li><strong>Sign-in and technical logs:</strong> when you sign in, we store the IP address and the type of device or app of that sign-in. Our servers also keep short technical logs of requests (for example IP address, time and which function was called). Needed to keep accounts and servers secure, to limit misuse and to find errors.</li>
+      <li><strong>E-mails:</strong> your e-mail address and the content of the messages we send you (such as sign-up and password codes) and of the messages you send us. Needed to confirm your address, let you reset your password and answer you.</li>
       <li><strong>Notifications:</strong> notifications in the app, your notification settings and, if you allow push notifications, a device token from Google Firebase Cloud Messaging.</li>
       <li><strong>Crash reports:</strong> when the app crashes or hits an error, a technical report is sent to Google Firebase Crashlytics: the error and where in the app it happened, the app version, device model, operating system version, memory and storage size, whether the device is rooted, whether the app was in the background, the time, and random installation and session IDs created for crash reporting. We do <strong>not</strong> add your username, e-mail address or account ID to these reports. Needed to find and fix errors and keep the app stable and secure.</li>
       <li><strong>Questions:</strong> questions you suggest and reports about questions, and whether you want your name shown on approved questions.</li>
@@ -34,8 +37,8 @@
   <div class="card">
     <h2>3. Legal bases (GDPR article 6)</h2>
     <ul>
-      <li><strong>Contract:</strong> account, game, friends, chat and notifications in the app, because you asked us to provide Quatle.</li>
-      <li><strong>Legitimate interest and legal duties:</strong> age check, reports, moderation, protection against misuse and cheating, keeping safety records, and crash reports to keep the app working and secure, to protect players and meet our obligations under the EU Digital Services Act.</li>
+      <li><strong>Contract:</strong> account, game, friends, chat, notifications in the app and account e-mails, because you asked us to provide Quatle.</li>
+      <li><strong>Legitimate interest and legal duties:</strong> age check, reports, moderation, protection against misuse and cheating, keeping safety records, sign-in and technical logs, last activity for fair matchmaking, database backups, and crash reports to keep the app working and secure, to protect players and meet our obligations under the EU Digital Services Act.</li>
       <li><strong>Consent:</strong> push notifications, which you allow or refuse in your phone's settings, and the author name on your questions, which you can switch off at any time.</li>
     </ul>
   </div>
@@ -45,7 +48,7 @@
     <ul>
       <li>Other players see your username, avatar, level and game results. Chat messages are seen by the other player of the conversation.</li>
       <li>Moderators see reports and, for a chat report, the reported conversation, only to decide on the report.</li>
-      <li>Service providers that run Quatle for us: <strong>Supabase</strong> (database, sign-in, servers; our project is hosted in the EU, Frankfurt) <strong>Google Firebase Cloud Messaging</strong> (delivers push notifications) and <strong>Google Firebase Crashlytics</strong> (receives crash reports).</li>
+      <li>Service providers that run Quatle for us: <strong>Supabase</strong> (database, sign-in, servers; our project is hosted in the EU, Frankfurt), <strong>Google Firebase Cloud Messaging</strong> (delivers push notifications), <strong>Google Firebase Crashlytics</strong> (receives crash reports), <strong>Google Gmail</strong> (sends our account e-mails and holds our support mailbox) and <strong>GitHub Pages</strong> (hosts this website; GitHub logs the IP address of visitors for security).</li>
       <li>Authorities, only where the law requires it, for example when information suggests a threat to someone's life or safety.</li>
     </ul>
     <p>Our providers may process some data outside the EU (for example in the United States). In that case they rely on safeguards recognised by EU law, such as the European Commission's Standard Contractual Clauses or the EU-US Data Privacy Framework.</p>
@@ -54,11 +57,15 @@
   <div class="card">
     <h2>5. How long we keep it</h2>
     <ul>
-      <li>Account, profile, game, friends, chat and notifications: as long as your account exists. When you delete your account they are deleted at once (chats also for the other player).</li>
+      <li>Account, profile, game, friends, chat and notifications: as long as your account exists. When you delete your account they are deleted from the game at once (chats also for the other player); see also "Database backups" below.</li>
       <li>Reports that were dismissed: 6 months. Reports that led to a measure, moderation decisions and appeals: 24 months after the measure ended. These stay, without your name, also after you delete your account.</li>
       <li>Automatic chat pauses and measures against unfounded reports: 6 months after they ended.</li>
       <li>After you delete your account: your username stays reserved for 90 days; if your account was suspended or banned, a protected (hashed) form of your e-mail address is kept until the suspension ends, or 24 months after a ban, so it cannot sign up again; a record that the account was deleted is kept for 24 months.</li>
       <li>Push tokens: until you sign out, the token changes or you delete your account.</li>
+      <li>Last activity: as long as your account exists.</li>
+      <li>IP address and device type of a sign-in: until that sign-in ends (for example when you sign out) or you delete your account. Technical server logs: up to 7 days.</li>
+      <li>E-mails: as long as we need them to help you or to handle a legal claim.</li>
+      <li>Database backups: we keep protected copies so we can recover from a failure, and delete each copy after at most 30 days. Data you delete can stay in these copies until then; we use them only for recovery.</li>
       <li>Crash reports: 90 days at Google Firebase Crashlytics, then they are deleted.</li>
     </ul>
   </div>
