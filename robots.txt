@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ridius97.github.io/quatle-site/sitemap.xml

@@ -1,16 +1,16 @@
 :root {
-  --bg: #141a2b;
-  --card: #222c4d;
+  --bg: #3a0ca3;
+  --card: #4a18b8;
   --border: rgba(255, 255, 255, 0.15);
   --text: #ffffff;
-  --muted: #d7ddf0;
-  --accent: #4fa3ff;
-  --danger: #ff6b7a;
+  --muted: #ece6fb;
+  --accent: #ffd21f;
+  --danger: #ff9d92;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: linear-gradient(135deg, #1a2238, #1f2c4d 40%, #243663 75%, #1b2745);
+  background: linear-gradient(180deg, #5b21d6, #3a0ca3);
   background-attachment: fixed;
   color: var(--text);
   font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -37,3 +37,4 @@ code {
   padding: 1px 6px;
 }
 footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+.logo { display: block; margin: 0 0 8px; }
